@@ -1,0 +1,529 @@
+# Criado por https://www.toptal.com/developers/gitignore/api/aspnetcore,visualstudio
+# Edite em https://www.toptal.com/developers/gitignore?templates=aspnetcore,visualstudio
+
+### Núcleo ASPNET ###
+## Ignore arquivos temporários do Visual Studio, resultados de compilação e
+## arquivos gerados por complementos populares do Visual Studio.
+
+# Arquivos específicos do usuário
+*.suo
+*.usuário
+*.userosscache
+*.sln.docstates
+
+# Arquivos específicos do usuário (MonoDevelop/Xamarin Studio)
+*.preferências do usuário
+
+# Resultados da construção
+[Dd]ebug/
+[Dd]ebugPúblico/
+[Rr]liberação/
+[Rr]lançamentos/
+x64/
+x86/
+prédio/
+[Bb]em/
+[Oo]bj/
+[Ll]og/
+
+# Diretório de cache/opções do Visual Studio 2015
+.vs/
+# Descomente se você tiver tarefas que criam os arquivos estáticos do projeto em wwwroot
+#wwwroot/
+
+# Resultados do teste MSTest
+[Tt]est[Rr]resultado*/
+[Bb]construir[Ll]og.*
+
+# NUNIT
+*.EstadoVisual.xml
+Resultado do teste.xml
+
+# Resultados da construção de um projeto ATL
+[Dd]ebugPS/
+[Rr]liberaçãoPS/
+dlldata.c
+
+# DNX
+projeto.lock.json
+projeto.fragmento.lock.json
+artefatos/
+
+*_i.c
+*_p.c
+*_i.h
+*.semente
+*.meta
+*.obj
+*.pch
+*.pdb
+*.pgc
+*.pgd
+*.rsp
+*.sbr
+*.tlb
+*.tli
+*.tlh
+*.tmp
+*.tmp_proj
+*.registro
+*.vspscc
+*.vssscc
+.compilações
+*.pidb
+*.svclog
+*.scc
+
+# Arquivos de teste Chutzpah
+_Audácia*
+
+# Arquivos de cache do Visual C++
+ipch/
+*.aps
+*.ncb
+*.opendb
+*.opensdf
+*.sdf
+*.arquivo de cache
+*.VC.db
+*.VC.VC.opendb
+
+# Criador de perfil do Visual Studio
+*.psess
+*.vsp
+*.vspx
+*.seiva
+
+# Espaço de trabalho local do TFS 2012
+$tf/
+
+# Kit de ferramentas de automação de orientação
+*.gpState
+
+# ReSharper é um complemento de codificação .NET
+_ReSharper*/
+*.[Rr]e[Ss]harpista
+*.DotSettings.usuário
+
+# JustCode é um complemento de codificação .NET
+.JustCode
+
+# TeamCity é um complemento de construção
+_EquipeCidade*
+
+# DotCover é uma ferramenta de cobertura de código
+*.dotCover
+
+# Resultados da cobertura de código do Visual Studio
+*.cobertura
+*.coberturaxml
+
+#NCrunch
+_NCrunch_*
+.*crunch*.local.xml
+nCrunchTemp_*
+
+# PoderosoAlce
+*.mm.*
+AutoTest.Net/
+
+# Bancada de trabalho web (sass)
+.sass-cache/
+
+# Pasta de saída do Installshield
+[Ee]xpress/
+
+# DocProject é um complemento gerador de documentação
+DocProject/buildhelp/
+DocProject/Ajuda/*.HxT
+DocProject/Ajuda/*.HxC
+DocProject/Ajuda/*.hhc
+DocProject/Ajuda/*.hhk
+DocProject/Ajuda/*.hhp
+DocProject/Ajuda/Html2
+DocProject/Ajuda/html
+
+# Diretório Click-Once
+publicar/
+
+# Publicar saída da Web
+*.[Pp]publicar.xml
+*.azurePubxml
+# TODO: Comente a próxima linha se você quiser verificar suas configurações de implantação na web
+# mas as strings de conexão do banco de dados (com senhas potenciais) não serão criptografadas
+*.pubxml
+*.publicarproj
+
+# Configurações de publicação do Microsoft Azure Web App. Comente a próxima linha se desejar
+# verificar as configurações de publicação do seu aplicativo Web do Azure, mas informações confidenciais contidas
+# nesses scripts não serão criptografados
+Scripts de publicação/
+
+# Pacotes NuGet
+*.nupkg
+# A pasta de pacotes pode ser ignorada devido ao Package Restore
+**/pacotes/*
+# exceto build/, que é usado como um destino do MSBuild.
+!**/pacotes/construção/
+# Descomente se necessário, porém geralmente ele será regenerado quando necessário
+#!**/pacotes/repositórios.config
+# Os arquivos project.json do NuGet v3 produzem mais arquivos ignoráveis
+*.nuget.props
+*.nuget.targets
+
+# Saída de compilação do Microsoft Azure
+csx/
+*.build.csdef
+
+# Emulador do Microsoft Azure
+ecf/
+rcf/
+
+# Diretórios e arquivos de pacotes de aplicativos da Windows Store
+Pacotes de aplicativos/
+BundleArtifacts/
+Pacote.StoreAssociation.xml
+_pkginfo.txt
+
+# Arquivos de cache do Visual Studio
+# arquivos terminados em .cache podem ser ignorados
+*.[Cc]dor
+# mas mantenha o controle dos diretórios que terminam em .cache
+!*.[Cc]dor/
+
+# Outros
+ClientBin/
+~$*
+*~
+*.dbmdl
+*.dbproj.schemaview
+*.jfm
+*.pfx
+*.publicar configurações
+módulos_de_nó/
+orleans.codegen.cs
+
+# Como há vários fluxos de trabalho, descomente a próxima linha para ignorar bower_components
+# (https://github.com/github/gitignore/pull/1529#issuecomment-104372622)
+#componentes_bower/
+
+# Projetos RIA/Silverlight
+Código_gerado/
+
+# Fazer backup e relatar arquivos da conversão de um arquivo de projeto antigo
+# para uma versão mais recente do Visual Studio. Arquivos de backup não são necessários,
+# porque temos git ;-)
+_Arquivos_de_relatório_de_atualização/
+Backup*/
+Log de atualização*.XML
+Log de atualização*.htm
+
+# Arquivos do SQL Server
+*.mdf
+*.ldf
+
+# Projetos de Business Intelligence
+*.rdl.dados
+*.bim.layout
+*.bim_*.configurações
+
+# Microsoft Fakes
+FakesAssemblies/
+
+# Arquivo de configuração do plugin GhostDoc
+*.GhostDoc.xml
+
+# Ferramentas Node.js para Visual Studio
+.ntvs_análise.dat
+
+# Log de compilação do Visual Studio 6
+*.plg
+
+# Arquivo de opções do espaço de trabalho do Visual Studio 6
+*.optar
+
+# Saída de compilação do Visual Studio LightSwitch
+**/*.HTMLClient/ArtefatosGerados
+**/*.DesktopClient/ArtefatosGerados
+**/*.DesktopClient/ModelManifest.xml
+**/*.Servidor/ArtefatosGerados
+**/*.Servidor/ModelManifest.xml
+_Extensões_Pvt
+
+# Gerenciador de dependências de pacotes
+.pacote/pacote.exe
+arquivos-pacote/
+
+# FALSO - F# Fazer
+.falso/
+
+# JetBrains Rider
+.ideia/
+*.sln.iml
+
+# CodeRush
+.cr/
+
+# Ferramentas Python para Visual Studio (PTVS)
+__pycache__/
+*.pyc
+
+# Bolo - Descomente se você estiver usando
+# ferramentas/
+
+### Estúdio Visual ###
+##
+## Obtenha as últimas novidades em https://github.com/github/gitignore/blob/main/VisualStudio.gitignore
+
+# Arquivos específicos do usuário
+*.rsuser
+
+# Arquivos específicos do usuário (MonoDevelop/Xamarin Studio)
+
+# Arquivos Mono gerados automaticamente
+mono_crash.*
+
+# Resultados da construção
+[Ww][Ii][Nn]32/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+[Ll]ogs/
+
+# Diretório de cache/opções do Visual Studio 2015/2017
+# Descomente se você tiver tarefas que criam os arquivos estáticos do projeto em wwwroot
+
+# Arquivos gerados automaticamente pelo Visual Studio 2017
+Arquivos\gerados/
+
+# Resultados do teste MSTest
+
+# NUnit
+unidade-*.xml
+
+# Resultados da construção de um projeto ATL
+
+# Resultados de referência
+BenchmarkDotNet.Artefatos/
+
+# .NET Core
+
+# Andaime ASP.NET
+AndaimeReadMe.txt
+
+# StyleCop
+StyleCopReport.xml
+
+# Arquivos criados pelo Visual Studio
+*_h.h
+*.iobj
+*.ipdb
+*_wpftmp.csproj
+*.tlog
+
+# Arquivos de teste Chutzpah
+
+# Arquivos de cache do Visual C++
+
+# Criador de perfil do Visual Studio
+
+# Arquivos de rastreamento do Visual Studio
+*.e2e
+
+# Espaço de trabalho local do TFS 2012
+
+# Kit de ferramentas de automação de orientação
+
+# ReSharper é um complemento de codificação .NET
+
+# TeamCity é um complemento de construção
+
+# DotCover é uma ferramenta de cobertura de código
+
+# AxoCover é uma ferramenta de cobertura de código
+.axoCover/*
+!.axoCover/configurações.json
+
+# Coverlet é uma ferramenta de cobertura de código multiplataforma gratuita
+cobertura*.json
+cobertura*.xml
+cobertura*.info
+
+# Resultados da cobertura de código do Visual Studio
+
+#NCrunch
+
+# PoderosoAlce
+
+# Bancada de trabalho web (sass)
+
+# Pasta de saída do Installshield
+
+# DocProject é um complemento gerador de documentação
+
+# Diretório Click-Once
+
+# Publicar saída da Web
+# Nota: Comente a próxima linha se você quiser verificar suas configurações de implantação na web,
+# mas as strings de conexão do banco de dados (com senhas potenciais) não serão criptografadas
+
+# Configurações de publicação do Microsoft Azure Web App. Comente a próxima linha se desejar
+# verificar as configurações de publicação do seu aplicativo Web do Azure, mas informações confidenciais contidas
+# nesses scripts não serão criptografados
+
+# Pacotes NuGet
+# Pacotes de símbolos NuGet
+*.snupkg
+# A pasta de pacotes pode ser ignorada devido ao Package Restore
+**/[Pp]embalagens/*
+# exceto build/, que é usado como um destino do MSBuild.
+!**/[Pp]embalagens/construção/
+# Descomente se necessário, porém geralmente ele será regenerado quando necessário
+#!**/[Pp]ackages/repositórios.config
+# Os arquivos project.json do NuGet v3 produzem mais arquivos ignoráveis
+
+# Saída de compilação do Microsoft Azure
+
+# Emulador do Microsoft Azure
+
+# Diretórios e arquivos de pacotes de aplicativos da Windows Store
+*.appx
+*.appxbundle
+*.appxupload
+
+# Arquivos de cache do Visual Studio
+# arquivos terminados em .cache podem ser ignorados
+# mas mantenha o controle dos diretórios que terminam em .cache
+!?*.[Cc]dor/
+
+# Outros
+
+# Incluir arquivos de nomes fortes pode representar um risco de segurança
+# (https://github.com/github/gitignore/pull/2483#issue-259490424)
+#*.snk
+
+# Como há vários fluxos de trabalho, descomente a próxima linha para ignorar bower_components
+# (https://github.com/github/gitignore/pull/1529#issuecomment-104372622)
+
+# Projetos RIA/Silverlight
+
+# Fazer backup e relatar arquivos da conversão de um arquivo de projeto antigo
+# para uma versão mais recente do Visual Studio. Arquivos de backup não são necessários,
+# porque temos git ;-)
+Backup do ServiceFabric/
+*.rptproj.bak
+
+# Arquivos do SQL Server
+*.ndf
+
+# Projetos de Business Intelligence
+*.rptproj.rsuser
+*- [Bb]ackup.rdl
+*- [Bb]ackup ([0-9]).rdl
+*- [Bb]backup ([0-9][0-9]).rdl
+
+# Microsoft Fakes
+
+# Arquivo de configuração do plugin GhostDoc
+
+# Ferramentas Node.js para Visual Studio
+
+# Log de compilação do Visual Studio 6
+
+# Arquivo de opções do espaço de trabalho do Visual Studio 6
+
+# Arquivo de espaço de trabalho gerado automaticamente pelo Visual Studio 6 (contém quais arquivos foram abertos etc.)
+*.vbw
+
+# Arquivo de projeto gerado automaticamente pelo Visual Studio 6 (contém quais arquivos foram abertos etc.)
+*.vbp
+
+# Espaço de trabalho do Visual Studio 6 e arquivo de projeto (arquivos de projeto de trabalho contendo arquivos a serem incluídos no projeto)
+*.dsw
+*.dsp
+
+# Arquivos técnicos do Visual Studio 6
+
+# Saída de compilação do Visual Studio LightSwitch
+
+# Gerenciador de dependências de pacotes
+
+# FALSO - F# Fazer
+
+# Configurações pessoais do CodeRush
+.cr/pessoal
+
+# Ferramentas Python para Visual Studio (PTVS)
+
+# Bolo - Descomente se você estiver usando
+# ferramentas/**
+# !tools/pacotes.config
+
+# Estúdio de guias
+*.tss
+
+# Arquivo de configuração JustMock da Telerik
+*.jmconfig
+
+# Saída de construção do BizTalk
+*.btp.cs
+*.btm.cs
+*.odx.cs
+*.xsd.cs
+
+# Resultados da análise da IU do OpenCover
+Capa Aberta/
+
+# Saída de execução local do Azure Stream Analytics
+ASALocalRun/
+
+# Log binário e estruturado do MSBuild
+*.binlog
+
+# Arquivo de configuração do depurador de GPU NVidia Nsight
+*.nvuser
+
+# Pasta de trabalho MFractors (ferramenta de produtividade Xamarin)
+.mfractor/
+
+# Histórico local para o Visual Studio
+.história local/
+
+# Arquivos de histórico do Visual Studio (VSHistory)
+.vhistória/
+
+# Banco de dados temporário de verificação de integridade do BeatPulse
+banco de dados de verificação de saúde
+
+# Pasta de backup para a ferramenta de conversão de referência de pacote no Visual Studio 2017
+Backup de Migração/
+
+# Pasta de trabalho do Ionide (ferramentas multiplataforma F# VS Code)
+.ionídeo/
+
+# Fody - esquema XML gerado automaticamente
+FodyWeavers.xsd
+
+# Arquivos VS Code para quem trabalha com múltiplas ferramentas
+.vscode/*
+!.vscode/configurações.json
+!.vscode/tarefas.json
+!.vscode/launch.json
+!.vscode/extensões.json
+*.código-espaço de trabalho
+
+# Histórico local para o Visual Studio Code
+.história/
+
+# Arquivos do Windows Installer de saídas de compilação
+*.táxi
+*.msi
+*.msix
+*.msm
+*.msp
+
+# JetBrains Rider
+
+### Patch do VisualStudio ###
+# Arquivos adicionais criados pelo Visual Studio
+
+# Fim de https://www.toptal.com/developers/gitignore/api/aspnetcore,visualstudio
