@@ -22,7 +22,7 @@ namespace Exemplo2.Controllers
         {
             return View();
         }
-        public IActionResult QuemSomos()
+        public IActionResult Bebidas()
         {
             return View();
         }
