@@ -18,7 +18,11 @@ namespace Exemplo2.Controllers
             return View();
         }
 
-        public IActionResult Privacy()
+        public IActionResult Cardapio()
+        {
+            return View();
+        }
+        public IActionResult QuemSomos()
         {
             return View();
         }

@@ -19,4 +19,9 @@ html {
 
 body {
   margin-bottom: 60px;
+  background-color: antiquewhite;
+}
+img {
+    border: 3px solid #000;
+    border-radius: 15px;
 }
